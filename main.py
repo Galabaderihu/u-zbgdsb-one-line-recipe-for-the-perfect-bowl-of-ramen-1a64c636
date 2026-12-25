@@ -27,6 +27,8 @@ def check(line: str) -> None:
     assert "500ml simmering chicken-ginger stock" in line
     assert "ramen 90 seconds" in line
     assert "6.5-minute egg" in line
+    assert "soy, chili crisp in a warmed bowl" in line
+    assert "scallions" in line
     # The one memorable trick lands last.
     assert line.endswith("tahini fakes tonkotsu.")
 
